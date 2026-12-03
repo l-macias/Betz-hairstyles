@@ -1,54 +1,60 @@
-// ─── Instagram ────────────────────────────────────────────────────────────────
+// ─── Instagram ──────────────────────────────────────────
 export const INSTAGRAM_HANDLE = '@betzhairstyles';
 export const INSTAGRAM_URL = 'https://instagram.com/betzhairstyles';
 
-// ─── Portfolio ────────────────────────────────────────────────────────────────
+// ─── Portfolio ──────────────────────────────────────────
 export const PORTFOLIO_ITEMS = [
-  {
-    id: 1,
-    title: 'Recogido alto Clean Look',
-    category: 'Eventos',
-    image: '/portfolio/1-recogido-bajo-novia.webp',
-    size: 'tall',
-  },
+ {
+  id: 1,
+  title: 'Peinado de novia estilo romántico',
+  category: 'Novias',
+  image: '/portfolio/novia-editorial.webp',
+  size: 'tall',
+  position: 'center 20%',
+},
   {
     id: 2,
-    title: 'Semirecogido de Novia Pulido',
+    title: 'Semirrecogido de novia pulido con tocado',
     category: 'Novias',
     image: '/portfolio/2-semirecogido-tocado.webp',
     size: 'square',
-  },
-  {
-    id: 3,
-    title: 'Semirecogido con Ondas Románticas',
-    category: 'Eventos',
-    image: '/portfolio/3-ondas-frente-glam.webp',
-    size: 'square',
-  },
-  {
-    id: 4,
-    title: 'Trenza Boho',
-    category: 'Eventos',
-    image: '/portfolio/4-trenza-boho-largo.webp',
-    size: 'tall',
-  },
-  {
-    id: 5,
-    title: 'Peinado con Ondas Rotas',
-    category: 'Eventos',
-    image: '/portfolio/5-rodete-alto-perlas.webp',
-    size: 'square',
+    position: 'center 15%',
   },
   {
     id: 6,
-    title: 'Ondas Hollywood',
+    title: 'Recogido con textura',
     category: 'Eventos',
-    image: '/portfolio/6-hollywood-waves-miss.webp',
+    image: '/portfolio/recogido-texturizado-espalda.webp',
+    size: 'square',
+    position: 'center 20%',
+  },
+  {
+    id: 3,
+    title: 'Preparación de novia',
+    category: 'Novias',
+    image: '/portfolio/preparacion-novia.webp',
     size: 'tall',
+    position: 'center 20%',
+  },
+  {
+    id: 5,
+    title: 'Peinador con Ondas rotas',
+    category: 'Eventos',
+    image: '/portfolio/5-rodete-alto-perlas.webp',
+    size: 'square',
+    position: 'center 20%',
+  },
+  {
+    id: 4,
+    title: 'Trenza Boho con ondas',
+    category: 'Eventos',
+    image: '/portfolio/4-trenza-boho-largo.webp',
+    size: 'tall',
+    position: 'center 20%',
   },
 ];
 
-// ─── Servicios ────────────────────────────────────────────────────────────────
+// ─── Servicios ──────────────────────────────────────────
 export const SERVICES = [
   {
     id: 'bodas',
@@ -92,6 +98,7 @@ export const SERVICES = [
   },
 ];
 
+// ─── Estadísticas ───────────────────────────────────────
 export const STATS = [
   { value: '+500', label: 'Clientas felices' },
   { value: '8 años', label: 'De trayectoria profesional' },
@@ -99,8 +106,7 @@ export const STATS = [
   { value: '100%', label: 'Productos de primera línea' },
 ];
 
-// lib/constants.ts
-
+// ─── Testimonios ────────────────────────────────────────
 export const TESTIMONIALS = [
   {
     id: 1,
@@ -108,8 +114,8 @@ export const TESTIMONIALS = [
     event: 'Novia de Día',
     quote:
       'Betz, no tengo palabras para agradecerte. El peinado duró impecable todo el día, incluso con el viento de la ceremonia al aire libre. Me sentí yo misma, pero elevada al 100%. Sos una artista.',
-    image: '/images/testimonials/novia-eli.webp', // <-- Ruta a la foto de Agustina
-    peinado: 'Ondas rotas con semirecogido boho.', // Detalle extra premium
+    image: '/images/testimonials/novia-eli.webp',
+    peinado: 'Ondas rotas con semirecogido boho.',
   },
   {
     id: 2,
@@ -117,7 +123,7 @@ export const TESTIMONIALS = [
     event: 'Madrina',
     quote:
       'Excelente profesional. Entendió perfectamente lo que quería y lo adaptó a mi tipo de pelo. El recogido no se movió en toda la noche y recibí muchísimos cumplidos. La tranquilidad que te da Betz en la previa no tiene precio.',
-    image: '/images/testimonials/madrina-carla.webp', // <-- Ruta a la foto de Carla
+    image: '/images/testimonials/madrina-carla.webp',
     peinado: 'Recogido bajo texturizado elegante.',
   },
   {
@@ -126,11 +132,12 @@ export const TESTIMONIALS = [
     event: 'Quinceañera',
     quote:
       '¡Amé mi peinado! Duró toda la fiesta, bailé un montón y quedó re lindo en las fotos. Betz es súper dulce y me re ayudó a elegir. ¡Gracias!',
-    image: '/images/testimonials/quince-lucia.webp', // <-- Ruta a la foto de Lucía
+    image: '/images/testimonials/quince-lucia.webp',
     peinado: 'Coleta alta con volumen y ondas definidas.',
   },
 ];
 
+// ─── Videos ─────────────────────────────────────────────
 export const YOUTUBE_VIDEOS = [
   {
     id: 1,

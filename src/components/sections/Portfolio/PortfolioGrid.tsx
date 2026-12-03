@@ -40,7 +40,8 @@ export default function PortfolioGrid() {
     (max-width: 1280px) 50vw,
     25vw
   "
-          className="object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-105"
+          style={{ objectPosition: item.position || 'center' }}
+          className="object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
         />
         {/* Overlay premium */}
         <div className="absolute inset-0 flex items-end p-5 md:p-6 transition-all duration-500 bg-gradient-to-t from-noir/80 via-noir/20 to-transparent opacity-0 group-hover:opacity-100">
