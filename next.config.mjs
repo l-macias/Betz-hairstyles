@@ -8,9 +8,7 @@ const nextConfig = {
     'pg-cloudflare',
   ],
 
-  turbopack: {
-    disabled: true,
-  },
+  
 
   images: {
     formats: ['image/avif', 'image/webp'],
